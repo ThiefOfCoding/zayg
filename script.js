@@ -1,7 +1,7 @@
 /* =======================
    CONFIG
 ======================= */
-const IMAGE_URL = "https://i.ibb.co/XfjGkvcP/download.jpg";
+const IMAGE_URL = "https://i.ibb.co/JRS4gkSj/19528cfbc6608a159c5e437b68b3b415.jpg";
 
 /* =======================
    BACKGROUND: CONFETTI DOTS
